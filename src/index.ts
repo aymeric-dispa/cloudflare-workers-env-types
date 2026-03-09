@@ -1,13 +1,3 @@
-export interface Env {
-	APP_NAME: string;
-	API_URL: string;
-	MAX_RETRIES: number;
-	ENABLE_FEATURE: boolean;
-	TIMEOUT_MS: number;
-	ALLOWED_ORIGINS: any;
-	CONFIG: any;
-}
-
 export default {
 	async fetch(request: Request, env: Env): Promise<Response> {
 		const html = `
